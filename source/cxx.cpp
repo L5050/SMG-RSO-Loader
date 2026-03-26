@@ -1,4 +1,5 @@
 #include <common.h>
+/*
 #include <spm/memory.h>
 
 using spm::memory::Heap;
@@ -45,3 +46,5 @@ void * operator new[](size_t size, Heap heap)
 {
     return spm::memory::__memAlloc(heap, size);
 }
+
+*/

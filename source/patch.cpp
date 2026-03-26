@@ -1,4 +1,5 @@
 #include <common.h>
+/*
 #include <wii/os.h>
 
 #include "patch.h"
@@ -32,3 +33,4 @@ void _writeWord(void * ptr, u32 value)
 }
 
 }
+*/
